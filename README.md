@@ -1,1 +1,1 @@
-# converge-ai-startup
+# ai-based-template
